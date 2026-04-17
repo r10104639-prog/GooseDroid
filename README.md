@@ -1,3 +1,5 @@
+# This repository has been moved to [Codeberg](https://codeberg.org/caofangkuai/GooseDroid)
+
 # My English is not good,so all the following contents are translated by Google.
 
 # GooseDroid
