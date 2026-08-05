@@ -27,7 +27,7 @@ Watch your screen come alive with a playful goose that drags windows, steals you
 
 ## 📲 Installation
 
-1. Download the latest APK from [Releases](https://codeberg.org/caofangkuaiGooseDroid/releases)
+1. Download the latest APK from [Releases](https://github.com/caofangkuaiGooseDroid/releases)
 2. Enable **Install from Unknown Sources** in your device settings
 3. Install and launch the app
 4. Grant **overlay permission** when prompted
