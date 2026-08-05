@@ -29,12 +29,9 @@ android {
         applicationId "com.cfks.goosedroid"
         minSdk 24
         targetSdk 36
-        versionCode 5
-        versionName '1.0.4'
-
-        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        versionCode 10
+        versionName '1.0.9'
     }
-
 
 	signingConfigs {
        release {
@@ -53,8 +50,8 @@ android {
 
     buildTypes {
         release {
-            minifyEnabled false
-            shrinkResources false
+            minifyEnabled true
+            shrinkResources true
             zipAlignEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             //signingConfig signingConfigs.release
@@ -78,19 +75,37 @@ android {
     }
     
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    
+    packagingOptions {
+        exclude 'META-INF/**'
     }
 }
 
 dependencies {
-    implementation fileTree(dir: 'libs', include: ['*.jar'])
-    implementation libs.appcompat
-    implementation libs.material // 或者更高版本
+    implementation fileTree(dir: "libs", include: ["*.jar", "*.aar"])
 
-    implementation libs.activity
-    implementation libs.constraintlayout
-    testImplementation libs.junit
-    androidTestImplementation libs.ext.junit
-    androidTestImplementation libs.espresso.core
+    implementation("androidx.appcompat:appcompat:1.6.1")
+    implementation("com.google.android.material:material:1.11.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+    implementation("androidx.cardview:cardview:1.0.0")
+    // Fragment
+    implementation("androidx.fragment:fragment:1.6.2")
+    // Lifecycle
+    implementation("androidx.lifecycle:lifecycle-viewmodel:2.7.0")
+    implementation("androidx.lifecycle:lifecycle-livedata:2.7.0")
+    //MonitorCrashLib
+    implementation 'com.github.yangchong211.YCAndroidTool:MonitorCrashLib:1.2.8-fix'
+    implementation("androidx.annotation:annotation:1.7.0")
+    implementation("androidx.media:media:1.6.0")
+    implementation("androidx.coordinatorlayout:coordinatorlayout:1.2.0")
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    implementation("me.weishu:free_reflection:1.2.0")
+    //结绳
+    implementation 'cn.s5droid:core:1.0.0'
+    //Rhino
+    implementation 'io.apisense:rhino-android:1.3.0'
 }

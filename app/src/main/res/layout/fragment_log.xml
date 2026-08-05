@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="match_parent"
+     android:layout_width="match_parent"
+     android:background="?attr/colorSurface">
+
+    <LinearLayout
+         android:layout_height="match_parent"
+         android:layout_width="match_parent"
+         android:padding="16dp"
+         android:orientation="vertical">
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginBottom="8dp"
+             android:textSize="18sp"
+             android:textColor="?attr/colorPrimary"
+             android:text="@string/running_log"
+             android:textStyle="bold" />
+
+        <ListView
+             android:layout_height="match_parent"
+             android:layout_width="match_parent"
+             android:divider="?attr/colorPrimary"
+             android:id="@+id/list_view_logs"
+             android:dividerHeight="1dp">
+
+        </ListView>
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginBottom="16dp"
+         android:layout_marginEnd="16dp"
+         android:src="@drawable/delete_24"
+         android:contentDescription="Clear Logs"
+         app:backgroundTint="?attr/colorError"
+         app:tint="@android:color/white"
+         android:layout_alignParentEnd="true"
+         android:layout_alignParentBottom="true"
+         app:fabSize="normal"
+         android:id="@+id/fab_clear_logs" />
+
+</RelativeLayout>

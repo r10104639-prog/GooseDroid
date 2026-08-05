@@ -1,0 +1,35 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/GooseDroid/app/src/main/java/com/cfks/goosedroid/goose/GooseDesktop/TheGoose.java",
+      "selection": {
+        "end": {
+          "column": 68,
+          "index": 4215,
+          "line": 105
+        },
+        "start": {
+          "column": 68,
+          "index": 4215,
+          "line": 105
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/GooseDroid/app/src/main/java/com/cfks/goosedroid/mod/GooseSharedTool.java",
+      "selection": {
+        "end": {
+          "column": 35,
+          "index": 325,
+          "line": 13
+        },
+        "start": {
+          "column": 35,
+          "index": 325,
+          "line": 13
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/GooseDroid/app/src/main/java/com/cfks/goosedroid/mod/GooseSharedTool.java"
+}
