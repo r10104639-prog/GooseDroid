@@ -1,4 +1,4 @@
-99# GooseDroid 🦆
+099# GooseDroid 🦆
 
 > *Desktop Goose, now on your Android device!*
 
